@@ -1,0 +1,2 @@
+-- Optional: place custom initialization SQL here (roles, extensions, etc.).
+-- The backend primarily relies on its own migrations in backend/internal/db/migrations.

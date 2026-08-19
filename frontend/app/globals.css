@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 96%;
+    --foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 56.5%;
+    --primary: 222.2 84% 56.5%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --radius: 0.75rem;
+    --surface-base: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 222 33% 4%;
+    --foreground: 210 40% 96%;
+    --muted: 220 18% 14%;
+    --muted-foreground: 215 16% 72%;
+    --accent: 220 24% 18%;
+    --accent-foreground: 210 40% 96%;
+    --border: 220 19% 20%;
+    --input: 220 19% 20%;
+    --ring: 222.2 84% 56.5%;
+    --primary: 222.2 84% 56.5%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 220 18% 14%;
+    --secondary-foreground: 210 40% 96%;
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 210 40% 98%;
+    --surface-base: 222 24% 8%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+  .article-body h1 {
+    @apply text-2xl font-semibold mt-4 mb-2;
+  }
+
+  .article-body h2 {
+    @apply text-xl font-semibold mt-6 mb-2 border-b border-border pb-1;
+  }
+
+  .article-body h3 {
+    @apply text-lg font-semibold mt-4 mb-1;
+  }
+
+  .article-body span {
+    display: block;
+    margin-bottom: 0.75rem;
+    line-height: 1.65;
+  }
+
+  .article-body p {
+    margin-bottom: 0.75rem;
+    line-height: 1.65;
+  }
+
+  .article-body img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+  }
+
+  .article-body sup {
+    font-size: 0.75em;
+    vertical-align: super;
+  }
+
+  .article-body ol {
+    list-style: decimal;
+    padding-left: 1.5rem;
+    margin-top: 0.75rem;
+  }
+
+  .article-body li {
+    margin-bottom: 0.25rem;
+  }
+
+  .article-body a {
+    @apply text-primary underline underline-offset-2;
+  }
+
+  .grok-bg {
+	    background-color: hsl(var(--background));
+	    background-image:
+	      radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.06) 0, transparent 55%),
+	      radial-gradient(circle at 100% 0%, rgba(255, 255, 255, 0.045) 0, transparent 55%),
+	      radial-gradient(circle at 10% 70%, rgba(255, 255, 255, 0.03) 0, transparent 55%),
+	      radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.025) 0, transparent 55%);
+	    background-attachment: fixed;
+	    background-repeat: no-repeat;
+  }
+}
+
+@layer utilities {
+  .bg-slate-950\/70 {
+    background-color: hsl(var(--surface-base) / 0.95);
+    color: hsl(var(--foreground));
+  }
+
+  .bg-slate-950\/80 {
+    background-color: hsl(var(--surface-base) / 0.98);
+    color: hsl(var(--foreground));
+  }
+}
